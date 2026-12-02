@@ -1,0 +1,37 @@
+{
+  "name": "tokenizer",
+  "version": "1.0.0",
+  "description": "- **Token Name:** Aelidrys42 - **Ticker Symbol:** A42 - **Decimals:** 18 - **Max Supply:** 1,000,000 A42 - **Initial Supply:** 500,000 A42 - **Network:** Ethereum Sepolia Testnet (Chain ID: `11155111`) - **Contract Address:** `0x81f0D044bc80A7226F08c2BD02Dd1c95C8cC65be` - **Block Explorer:** [View on Sepolia Etherscan](https://sepolia.etherscan.io/address/0x81f0D044bc80A7226F08c2BD02Dd1c95C8cC65be)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^4.2.2",
+    "@nomicfoundation/hardhat-ignition": "^3.1.10",
+    "@nomicfoundation/hardhat-toolbox": "^7.0.0",
+    "@nomicfoundation/hardhat-toolbox-mocha-ethers": "^4.0.0",
+    "@types/chai": "^5.2.3",
+    "@types/chai-as-promised": "^8.0.2",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^22.20.6",
+    "chai": "^6.3.0",
+    "dotenv": "^18.0.10",
+    "ethers": "^6.17.0",
+    "forge-std": "github:foundry-rs/forge-std#v1.17.0",
+    "hardhat": "^3.22.0",
+    "mocha": "^12.0.3",
+    "typescript": "~6.0.3"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.6.1"
+  },
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git@vogsphere-v2-bg.1337.ma:vogsphere/intra-uuid-586c07a7-ab19-49cd-aaea-c237fdb0ca05-7819051-aelidrys"
+  }
+}
